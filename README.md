@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi I'm Habeeb 👋, a computer science student at Toronto Metropolitan University.<br><br>I love working on projects that attempt to solve real-world problems while<br>at the same time learning new skills and growing not only as a programmer<br>but also as a person.<br><br>I am currently working on Developing my Grade Predictor's random forest algorithm<br>and trying to figure out how I can extend its predictions through other applications.<br><br>
+Hi I'm Habeeb 👋, a computer science student at Toronto Metropolitan University.<br><br>I love working on projects that attempt to solve real-world problems while at the same time<br> learning new skills and growing not only as a programmer but also as a person.<br><br> I'm interested in Software Engineering, Ai/ML and Data Science/ Data analytics and am currently working on developing<br> my Grade Predictor's random forest algorithm and trying to figure out how I can extend its predictions through other applications.<br><br>
 
 
 ## Featured Projects:
