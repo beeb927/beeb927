@@ -5,10 +5,10 @@ Hi I'm Habeeb 👋, a computer science student at Toronto Metropolitan Universit
 
 ## Featured projects
 
-- **Ai Grade Predictor** -  A Python desktop app that trains a Random Forest model, and reports how accurately it predicts grades.
+- **[Ai Grade Predictor](https://github.com/beeb927/Ai-Grade-Predictor)** -  A Python desktop app that trains a Random Forest model, and reports how accurately it predicts grades.
 - **Reliable Webhook Delivery** - A backend project focused on retrying failed deliveries.
-- **Student Task Management System** - A React and Express app that adapts study schedules based on student progress.
-- **Supply Chain Performance Analytics** - A SQL and Power BI project exploring late deliveries and order trends.
+- **[Student Task Management System](https://github.com/beeb927/Student-Task-Management-System)** - A Full-stack React and Express app that adapts study schedules based on student progress.
+- **[Supply Chain Performance Analytics](https://github.com/beeb927/supply-chain-performance-analytics)** - A SQL and Power BI project exploring late deliveries and order trends.
 
 
 ## 🌐 Lets Connect!:
