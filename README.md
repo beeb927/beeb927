@@ -8,7 +8,7 @@ Hi I'm Habeeb 👋, a computer science student at Toronto Metropolitan Universit
 - **[Reliable Webhook Delivery](https://github.com/beeb927/reliable-webhook-delivery)** - A backend project focused on retrying failed deliveries.
 - **[Student Task Management System](https://github.com/beeb927/Student-Task-Management-System)** - A Full-stack React and Express app that adapts study schedules based on student progress.
 - **[Supply Chain Performance Analytics](https://github.com/beeb927/supply-chain-performance-analytics)** - A SQL and Power BI project exploring late deliveries and order trends.
-
+- **[Document QA with Citations](https://github.com/beeb927/Document-qa-with-citations)** - A local AI app that uses hybrid search to answer questions about PDFs, cite specific pages, and decline to answer when the documents lack evidence.
 
 ## 🌐 Lets Connect!:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Habeeb-Fadak) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:herohabeeb990@gmail.com) 
